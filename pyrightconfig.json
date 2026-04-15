@@ -1,0 +1,21 @@
+{
+  "pythonVersion": "3.13",
+  "pythonPlatform": "Darwin",
+  "venvPath": "/opt/homebrew/Caskroom/miniforge/base/envs",
+  "venv": "llm_env",
+  "extraPaths": [
+    ".",
+    "./core",
+    "./ui"
+  ],
+  "include": [
+    "."
+  ],
+  "exclude": [
+    "data",
+    "assets"
+  ],
+  "reportMissingImports": "warning",
+  "reportMissingModuleSource": "none",
+  "typeCheckingMode": "basic"
+}

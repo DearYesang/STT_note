@@ -1,0 +1,24 @@
+[project]
+name = "clova-note"
+version = "0.1.0"
+description = "클로바노트 클론 — macOS 한국어 음성 인식 앱"
+requires-python = ">=3.11"
+dependencies = [
+    "openai-whisper",
+    "sounddevice",
+    "soundfile",
+    "numpy",
+]
+
+[tool.pyright]
+pythonVersion = "3.13"
+pythonPlatform = "Darwin"
+venvPath = "/opt/homebrew/Caskroom/miniforge/base/envs"
+venv = "llm_env"
+extraPaths = [".", "core", "ui"]
+typeCheckingMode = "basic"
+reportMissingModuleSource = "none"
+
+[tool.pyrefly]
+python-interpreter = "/opt/homebrew/Caskroom/miniforge/base/envs/llm_env/bin/python"
+search-path = [".", "core", "ui"]
